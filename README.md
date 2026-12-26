@@ -1,0 +1,184 @@
+# Companies hiring now that have sponsored H-1B visas
+
+**162 companies with 18,050 open US jobs.** Updated 2026-12-26, and every morning after that.
+
+Most sponsor lists tell you who filed petitions years ago. This one only keeps a company if it has open US jobs today on its own job board, and at least 10 approved H-1B workers on record with USCIS.
+
+- Open jobs: counted daily from each company's own job board.
+- H-1B approvals: workers approved in fiscal years 2024 to 2026, new and continuing, from the [USCIS H-1B Employer Data Hub](https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub).
+- Want a spreadsheet? [h1b-sponsors-hiring.csv](h1b-sponsors-hiring.csv)
+
+**A past approval is not a promise.** Sponsorship is decided role by role. Read the end of the post, and ask the recruiter in the first call.
+
+| Company | Open US jobs | H-1B approvals |
+| --- | ---: | ---: |
+| [LinkedIn](https://rework.careers/companies/linkedin?ref=github) | 116 | 2,563 |
+| [DoorDash](https://rework.careers/companies/doordash?ref=github) | 395 | 1,302 |
+| [Databricks](https://rework.careers/companies/databricks?ref=github) | 373 | 1,087 |
+| [Snowflake](https://rework.careers/companies/snowflake?ref=github) | 264 | 1,085 |
+| [Stripe](https://rework.careers/companies/stripe?ref=github) | 324 | 816 |
+| [Pinterest](https://rework.careers/companies/pinterest?ref=github) | 96 | 771 |
+| [Zoox](https://rework.careers/companies/zoox?ref=github) | 284 | 766 |
+| [AbbVie](https://rework.careers/companies/abbvie?ref=github) | 1,254 | 626 |
+| [OpenAI](https://rework.careers/companies/openai?ref=github) | 642 | 622 |
+| [Block](https://rework.careers/companies/block?ref=github) | 119 | 551 |
+| [Roblox](https://rework.careers/companies/roblox?ref=github) | 230 | 521 |
+| [Airbnb](https://rework.careers/companies/airbnb?ref=github) | 88 | 492 |
+| [Robinhood](https://rework.careers/companies/robinhood?ref=github) | 190 | 468 |
+| [Zscaler](https://rework.careers/companies/zscaler?ref=github) | 130 | 462 |
+| [SoFi](https://rework.careers/companies/sofi?ref=github) | 70 | 447 |
+| [Twilio](https://rework.careers/companies/twilio?ref=github) | 51 | 369 |
+| [Instacart](https://rework.careers/companies/instacart?ref=github) | 40 | 368 |
+| [Coinbase](https://rework.careers/companies/coinbase?ref=github) | 163 | 336 |
+| [Western Digital](https://rework.careers/companies/western-digital?ref=github) | 92 | 329 |
+| [Axon](https://rework.careers/companies/axon?ref=github) | 357 | 327 |
+| [Okta](https://rework.careers/companies/okta?ref=github) | 123 | 317 |
+| [Chime Financial](https://rework.careers/companies/chime-financial?ref=github) | 75 | 314 |
+| [Bosch Group](https://rework.careers/companies/bosch-group?ref=github) | 272 | 306 |
+| [Anthropic](https://rework.careers/companies/anthropic?ref=github) | 596 | 300 |
+| [Lyft](https://rework.careers/companies/lyft?ref=github) | 82 | 292 |
+| [Rubrik](https://rework.careers/companies/rubrik?ref=github) | 86 | 287 |
+| [Palantir](https://rework.careers/companies/palantir?ref=github) | 246 | 281 |
+| [GoDaddy](https://rework.careers/companies/godaddy?ref=github) | 10 | 262 |
+| [MongoDB](https://rework.careers/companies/mongodb?ref=github) | 140 | 259 |
+| [Datadog](https://rework.careers/companies/datadog?ref=github) | 188 | 228 |
+| [Reddit](https://rework.careers/companies/reddit?ref=github) | 134 | 224 |
+| [Affirm](https://rework.careers/companies/affirm?ref=github) | 94 | 220 |
+| [Dropbox](https://rework.careers/companies/dropbox?ref=github) | 39 | 196 |
+| [Veeva](https://rework.careers/companies/veeva?ref=github) | 441 | 178 |
+| [Verkada](https://rework.careers/companies/verkada?ref=github) | 282 | 175 |
+| [Upstart](https://rework.careers/companies/upstart?ref=github) | 55 | 174 |
+| [Samsara](https://rework.careers/companies/samsara?ref=github) | 159 | 165 |
+| [Gusto](https://rework.careers/companies/gusto?ref=github) | 87 | 161 |
+| [Asana](https://rework.careers/companies/asana?ref=github) | 40 | 158 |
+| [NBCUniversal](https://rework.careers/companies/nbcuniversal?ref=github) | 331 | 153 |
+| [Scale AI](https://rework.careers/companies/scale-ai?ref=github) | 111 | 152 |
+| [Duolingo](https://rework.careers/companies/duolingo?ref=github) | 49 | 143 |
+| [Nuro](https://rework.careers/companies/nuro?ref=github) | 99 | 139 |
+| [Motional](https://rework.careers/companies/motional?ref=github) | 64 | 138 |
+| [Figma](https://rework.careers/companies/figma?ref=github) | 99 | 131 |
+| [Peloton](https://rework.careers/companies/peloton?ref=github) | 47 | 120 |
+| [Twitch](https://rework.careers/companies/twitch?ref=github) | 46 | 116 |
+| [Klaviyo](https://rework.careers/companies/klaviyo?ref=github) | 95 | 107 |
+| [Ramp](https://rework.careers/companies/ramp?ref=github) | 156 | 107 |
+| [Ripple](https://rework.careers/companies/ripple?ref=github) | 59 | 105 |
+| [Uber Freight](https://rework.careers/companies/uber-freight?ref=github) | 58 | 103 |
+| [Smartsheet](https://rework.careers/companies/smartsheet?ref=github) | 36 | 102 |
+| [Zuora](https://rework.careers/companies/zuora?ref=github) | 22 | 102 |
+| [Carvana](https://rework.careers/companies/carvana?ref=github) | 1,474 | 99 |
+| [Plaid](https://rework.careers/companies/plaid?ref=github) | 118 | 94 |
+| [Thumbtack](https://rework.careers/companies/thumbtack?ref=github) | 13 | 94 |
+| [Nextdoor](https://rework.careers/companies/nextdoor?ref=github) | 34 | 92 |
+| [Commure](https://rework.careers/companies/commure?ref=github) | 49 | 82 |
+| [Navan](https://rework.careers/companies/navan?ref=github) | 139 | 82 |
+| [Toast](https://rework.careers/companies/toast?ref=github) | 232 | 82 |
+| [Weee!](https://rework.careers/companies/weee?ref=github) | 15 | 82 |
+| [Flexport](https://rework.careers/companies/flexport?ref=github) | 111 | 76 |
+| [Kaseya](https://rework.careers/companies/kaseya?ref=github) | 22 | 75 |
+| [Discord](https://rework.careers/companies/discord?ref=github) | 26 | 74 |
+| [Carta](https://rework.careers/companies/carta?ref=github) | 33 | 70 |
+| [Epic Games](https://rework.careers/companies/epic-games?ref=github) | 36 | 68 |
+| [GRAIL](https://rework.careers/companies/grail?ref=github) | 29 | 64 |
+| [Notion](https://rework.careers/companies/notion?ref=github) | 94 | 63 |
+| [Brex](https://rework.careers/companies/brex?ref=github) | 235 | 62 |
+| [Adyen](https://rework.careers/companies/adyen?ref=github) | 86 | 61 |
+| [Attentive](https://rework.careers/companies/attentive?ref=github) | 33 | 61 |
+| [Mercor](https://rework.careers/companies/mercor?ref=github) | 86 | 61 |
+| [LendingTree](https://rework.careers/companies/lendingtree?ref=github) | 19 | 60 |
+| [Oportun](https://rework.careers/companies/oportun?ref=github) | 29 | 58 |
+| [Angi](https://rework.careers/companies/angi?ref=github) | 19 | 57 |
+| [Flatiron Health](https://rework.careers/companies/flatiron-health?ref=github) | 7 | 55 |
+| [Anyscale](https://rework.careers/companies/anyscale?ref=github) | 15 | 54 |
+| [Oscar Health](https://rework.careers/companies/oscar-health?ref=github) | 126 | 53 |
+| [Elastic](https://rework.careers/companies/elastic?ref=github) | 97 | 51 |
+| [Freshworks](https://rework.careers/companies/freshworks?ref=github) | 60 | 51 |
+| [Squarespace](https://rework.careers/companies/squarespace?ref=github) | 19 | 51 |
+| [Life360](https://rework.careers/companies/life360?ref=github) | 36 | 50 |
+| [Aledade](https://rework.careers/companies/aledade?ref=github) | 87 | 47 |
+| [Avery Dennison](https://rework.careers/companies/avery-dennison?ref=github) | 114 | 46 |
+| [Constant Contact](https://rework.careers/companies/constant-contact?ref=github) | 9 | 46 |
+| [Sumo Logic](https://rework.careers/companies/sumo-logic?ref=github) | 7 | 45 |
+| [Benchling](https://rework.careers/companies/benchling?ref=github) | 45 | 44 |
+| [Continental](https://rework.careers/companies/continental?ref=github) | 100 | 44 |
+| [Faire](https://rework.careers/companies/faire?ref=github) | 55 | 44 |
+| [Vanta](https://rework.careers/companies/vanta?ref=github) | 14 | 43 |
+| [Alo Yoga](https://rework.careers/companies/alo-yoga?ref=github) | 247 | 40 |
+| [Replit](https://rework.careers/companies/replit?ref=github) | 26 | 40 |
+| [Stitch Fix](https://rework.careers/companies/stitch-fix?ref=github) | 9 | 40 |
+| [Airtable](https://rework.careers/companies/airtable?ref=github) | 7 | 39 |
+| [Five9](https://rework.careers/companies/five9?ref=github) | 45 | 38 |
+| [Sezzle](https://rework.careers/companies/sezzle?ref=github) | 2 | 37 |
+| [Armada](https://rework.careers/companies/armada?ref=github) | 21 | 35 |
+| [Checkr](https://rework.careers/companies/checkr?ref=github) | 33 | 34 |
+| [Fivetran](https://rework.careers/companies/fivetran?ref=github) | 138 | 34 |
+| [NerdWallet](https://rework.careers/companies/nerdwallet?ref=github) | 13 | 33 |
+| [SeatGeek](https://rework.careers/companies/seatgeek?ref=github) | 30 | 33 |
+| [HelloFresh](https://rework.careers/companies/hellofresh?ref=github) | 106 | 32 |
+| [Justworks](https://rework.careers/companies/justworks?ref=github) | 84 | 32 |
+| [PointClickCare](https://rework.careers/companies/pointclickcare?ref=github) | 27 | 32 |
+| [SGS](https://rework.careers/companies/sgs?ref=github) | 228 | 32 |
+| [Socure](https://rework.careers/companies/socure?ref=github) | 63 | 32 |
+| [Wealthfront](https://rework.careers/companies/wealthfront?ref=github) | 12 | 32 |
+| [OpenTable](https://rework.careers/companies/opentable?ref=github) | 20 | 31 |
+| [Perplexity](https://rework.careers/companies/perplexity?ref=github) | 129 | 31 |
+| [Coursera](https://rework.careers/companies/coursera?ref=github) | 4 | 30 |
+| [Yext](https://rework.careers/companies/yext?ref=github) | 12 | 29 |
+| [BitGo](https://rework.careers/companies/bitgo?ref=github) | 31 | 28 |
+| [Airwallex](https://rework.careers/companies/airwallex?ref=github) | 177 | 27 |
+| [Collibra](https://rework.careers/companies/collibra?ref=github) | 12 | 27 |
+| [Experian](https://rework.careers/companies/experian?ref=github) | 48 | 26 |
+| [Mixpanel](https://rework.careers/companies/mixpanel?ref=github) | 28 | 26 |
+| [Taskrabbit](https://rework.careers/companies/taskrabbit?ref=github) | 14 | 26 |
+| [ClickUp](https://rework.careers/companies/clickup?ref=github) | 24 | 25 |
+| [Druva](https://rework.careers/companies/druva?ref=github) | 8 | 25 |
+| [Bloomreach](https://rework.careers/companies/bloomreach?ref=github) | 7 | 24 |
+| [LangChain](https://rework.careers/companies/langchain?ref=github) | 77 | 24 |
+| [YipitData](https://rework.careers/companies/yipitdata?ref=github) | 28 | 24 |
+| [Zocdoc](https://rework.careers/companies/zocdoc?ref=github) | 51 | 24 |
+| [Celonis](https://rework.careers/companies/celonis?ref=github) | 63 | 23 |
+| [Oura](https://rework.careers/companies/oura?ref=github) | 87 | 23 |
+| [Cresta](https://rework.careers/companies/cresta?ref=github) | 26 | 20 |
+| [Housecall Pro](https://rework.careers/companies/housecall-pro?ref=github) | 28 | 20 |
+| [Juniper Square](https://rework.careers/companies/juniper-square?ref=github) | 36 | 20 |
+| [SolarWinds](https://rework.careers/companies/solarwinds?ref=github) | 40 | 19 |
+| [Intercom](https://rework.careers/companies/intercom?ref=github) | 68 | 18 |
+| [Kong](https://rework.careers/companies/kong?ref=github) | 70 | 18 |
+| [Ping Identity](https://rework.careers/companies/ping-identity?ref=github) | 36 | 18 |
+| [Tala](https://rework.careers/companies/tala?ref=github) | 4 | 18 |
+| [HighRadius](https://rework.careers/companies/highradius?ref=github) | 20 | 17 |
+| [Nextiva](https://rework.careers/companies/nextiva?ref=github) | 3 | 17 |
+| [Public Storage](https://rework.careers/companies/public-storage?ref=github) | 467 | 17 |
+| [Thrive Market](https://rework.careers/companies/thrive-market?ref=github) | 12 | 17 |
+| [Cockroach Labs](https://rework.careers/companies/cockroach-labs?ref=github) | 5 | 16 |
+| [KnowBe4](https://rework.careers/companies/knowbe4?ref=github) | 12 | 16 |
+| [StockX](https://rework.careers/companies/stockx?ref=github) | 10 | 16 |
+| [Cision](https://rework.careers/companies/cision?ref=github) | 16 | 15 |
+| [Equinox](https://rework.careers/companies/equinox?ref=github) | 741 | 15 |
+| [Hopper](https://rework.careers/companies/hopper?ref=github) | 14 | 15 |
+| [InMobi](https://rework.careers/companies/inmobi?ref=github) | 9 | 15 |
+| [Vercel](https://rework.careers/companies/vercel?ref=github) | 65 | 15 |
+| [Gopuff](https://rework.careers/companies/gopuff?ref=github) | 717 | 14 |
+| [Sentry](https://rework.careers/companies/sentry?ref=github) | 25 | 14 |
+| [Doximity](https://rework.careers/companies/doximity?ref=github) | 14 | 13 |
+| [Drata](https://rework.careers/companies/drata?ref=github) | 6 | 13 |
+| [Liftoff](https://rework.careers/companies/liftoff?ref=github) | 15 | 13 |
+| [Omada Health](https://rework.careers/companies/omada-health?ref=github) | 23 | 13 |
+| [Dataiku](https://rework.careers/companies/dataiku?ref=github) | 21 | 12 |
+| [Harry's](https://rework.careers/companies/harrys?ref=github) | 10 | 12 |
+| [Instawork](https://rework.careers/companies/instawork?ref=github) | 10 | 12 |
+| [Maven Clinic](https://rework.careers/companies/maven-clinic?ref=github) | 26 | 12 |
+| [PagerDuty](https://rework.careers/companies/pagerduty?ref=github) | 31 | 12 |
+| [Paxos](https://rework.careers/companies/paxos?ref=github) | 21 | 12 |
+| [Nium](https://rework.careers/companies/nium?ref=github) | 5 | 11 |
+| [ShipMonk](https://rework.careers/companies/shipmonk?ref=github) | 53 | 11 |
+| [Skillsoft](https://rework.careers/companies/skillsoft?ref=github) | 5 | 11 |
+| [StackAdapt](https://rework.careers/companies/stackadapt?ref=github) | 41 | 11 |
+| [Fireblocks](https://rework.careers/companies/fireblocks?ref=github) | 12 | 10 |
+
+## Something wrong or missing?
+
+Open an issue. Companies go missing when their job board isn't one we read, or when they file under a legal name we haven't matched.
+
+## Where this comes from
+
+I build [ReWork](https://rework.careers/?ref=github), which matches your resume to open jobs and tailors it to each one without making anything up. The list is a by-product of the job data, and it's free to use and share with a link back. This is not immigration advice.
