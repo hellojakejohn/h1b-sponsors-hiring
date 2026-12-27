@@ -1,6 +1,6 @@
 # Companies hiring now that have sponsored H-1B visas
 
-**162 companies with 18,050 open US jobs.** Updated 2026-12-26, and every morning after that.
+**162 companies with 18,050 open US jobs.** Updated 2026-12-27, and every morning after that.
 
 Most sponsor lists tell you who filed petitions years ago. This one only keeps a company if it has open US jobs today on its own job board, and at least 10 approved H-1B workers on record with USCIS.
 
