@@ -1,6 +1,6 @@
 # Companies hiring now that have sponsored H-1B visas
 
-**173 companies with 18,710 open US jobs.** Updated 2026-12-27, and every morning after that.
+**172 companies with 18,701 open US jobs.** Updated 2026-12-27, and every morning after that.
 
 Most sponsor lists tell you who filed petitions years ago. This one only keeps a company if it has open US jobs today on its own job board, and at least 10 approved H-1B workers on record with USCIS.
 
@@ -107,7 +107,6 @@ Most sponsor lists tell you who filed petitions years ago. This one only keeps a
 | [Faire](https://rework.careers/companies/faire?ref=github) | 55 | 44 |
 | [Vanta](https://rework.careers/companies/vanta?ref=github) | 14 | 43 |
 | [Scopely](https://rework.careers/companies/scopely?ref=github) | 38 | 42 |
-| [Domino](https://rework.careers/companies/domino?ref=github) | 9 | 41 |
 | [Alo Yoga](https://rework.careers/companies/alo-yoga?ref=github) | 247 | 40 |
 | [Replit](https://rework.careers/companies/replit?ref=github) | 26 | 40 |
 | [Stitch Fix](https://rework.careers/companies/stitch-fix?ref=github) | 9 | 40 |
