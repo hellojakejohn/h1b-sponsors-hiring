@@ -1,12 +1,12 @@
 company,open_us_jobs,h1b_approvals,jobs_url
-LinkedIn,116,2563,https://rework.careers/companies/linkedin
+LinkedIn,117,2563,https://rework.careers/companies/linkedin
 DoorDash,395,1302,https://rework.careers/companies/doordash
 Databricks,373,1087,https://rework.careers/companies/databricks
 Snowflake,264,1085,https://rework.careers/companies/snowflake
 Stripe,324,816,https://rework.careers/companies/stripe
 Pinterest,96,771,https://rework.careers/companies/pinterest
-Zoox,284,766,https://rework.careers/companies/zoox
-AbbVie,1254,626,https://rework.careers/companies/abbvie
+Zoox,282,766,https://rework.careers/companies/zoox
+AbbVie,1255,626,https://rework.careers/companies/abbvie
 OpenAI,642,622,https://rework.careers/companies/openai
 Block,119,551,https://rework.careers/companies/block
 Roblox,230,521,https://rework.careers/companies/roblox
@@ -32,14 +32,16 @@ Datadog,188,228,https://rework.careers/companies/datadog
 Reddit,134,224,https://rework.careers/companies/reddit
 Affirm,94,220,https://rework.careers/companies/affirm
 Dropbox,39,196,https://rework.careers/companies/dropbox
+Torc Robotics,23,178,https://rework.careers/companies/torc-robotics
 Veeva,441,178,https://rework.careers/companies/veeva
 Verkada,282,175,https://rework.careers/companies/verkada
 Upstart,55,174,https://rework.careers/companies/upstart
-Samsara,159,165,https://rework.careers/companies/samsara
+Qualtrics,155,166,https://rework.careers/companies/qualtrics
+Samsara,163,165,https://rework.careers/companies/samsara
 Gusto,87,161,https://rework.careers/companies/gusto
 Asana,40,158,https://rework.careers/companies/asana
 NBCUniversal,331,153,https://rework.careers/companies/nbcuniversal
-Scale AI,111,152,https://rework.careers/companies/scale-ai
+Scale AI,116,152,https://rework.careers/companies/scale-ai
 Duolingo,49,143,https://rework.careers/companies/duolingo
 Nuro,99,139,https://rework.careers/companies/nuro
 Motional,64,138,https://rework.careers/companies/motional
@@ -58,12 +60,13 @@ Thumbtack,13,94,https://rework.careers/companies/thumbtack
 Nextdoor,34,92,https://rework.careers/companies/nextdoor
 Commure,49,82,https://rework.careers/companies/commure
 Navan,139,82,https://rework.careers/companies/navan
-Toast,232,82,https://rework.careers/companies/toast
+Toast,231,82,https://rework.careers/companies/toast
 Weee!,15,82,https://rework.careers/companies/weee
 Flexport,111,76,https://rework.careers/companies/flexport
 Kaseya,22,75,https://rework.careers/companies/kaseya
 Discord,26,74,https://rework.careers/companies/discord
 Carta,33,70,https://rework.careers/companies/carta
+Amplitude,35,69,https://rework.careers/companies/amplitude
 Epic Games,36,68,https://rework.careers/companies/epic-games
 GRAIL,29,64,https://rework.careers/companies/grail
 Notion,94,63,https://rework.careers/companies/notion
@@ -82,13 +85,16 @@ Freshworks,60,51,https://rework.careers/companies/freshworks
 Squarespace,19,51,https://rework.careers/companies/squarespace
 Life360,36,50,https://rework.careers/companies/life360
 Aledade,87,47,https://rework.careers/companies/aledade
-Avery Dennison,114,46,https://rework.careers/companies/avery-dennison
+Avery Dennison,115,46,https://rework.careers/companies/avery-dennison
 Constant Contact,9,46,https://rework.careers/companies/constant-contact
+Formlabs,225,45,https://rework.careers/companies/formlabs
 Sumo Logic,7,45,https://rework.careers/companies/sumo-logic
-Benchling,45,44,https://rework.careers/companies/benchling
+Benchling,44,44,https://rework.careers/companies/benchling
 Continental,100,44,https://rework.careers/companies/continental
 Faire,55,44,https://rework.careers/companies/faire
 Vanta,14,43,https://rework.careers/companies/vanta
+Scopely,38,42,https://rework.careers/companies/scopely
+Domino,9,41,https://rework.careers/companies/domino
 Alo Yoga,247,40,https://rework.careers/companies/alo-yoga
 Replit,26,40,https://rework.careers/companies/replit
 Stitch Fix,9,40,https://rework.careers/companies/stitch-fix
@@ -98,16 +104,17 @@ Sezzle,2,37,https://rework.careers/companies/sezzle
 Armada,21,35,https://rework.careers/companies/armada
 Checkr,33,34,https://rework.careers/companies/checkr
 Fivetran,138,34,https://rework.careers/companies/fivetran
+Tekion,16,34,https://rework.careers/companies/tekion
 NerdWallet,13,33,https://rework.careers/companies/nerdwallet
 SeatGeek,30,33,https://rework.careers/companies/seatgeek
 HelloFresh,106,32,https://rework.careers/companies/hellofresh
 Justworks,84,32,https://rework.careers/companies/justworks
 PointClickCare,27,32,https://rework.careers/companies/pointclickcare
-SGS,228,32,https://rework.careers/companies/sgs
+SGS,229,32,https://rework.careers/companies/sgs
 Socure,63,32,https://rework.careers/companies/socure
 Wealthfront,12,32,https://rework.careers/companies/wealthfront
 OpenTable,20,31,https://rework.careers/companies/opentable
-Perplexity,129,31,https://rework.careers/companies/perplexity
+Perplexity,130,31,https://rework.careers/companies/perplexity
 Coursera,4,30,https://rework.careers/companies/coursera
 Yext,12,29,https://rework.careers/companies/yext
 BitGo,31,28,https://rework.careers/companies/bitgo
@@ -124,9 +131,12 @@ YipitData,28,24,https://rework.careers/companies/yipitdata
 Zocdoc,51,24,https://rework.careers/companies/zocdoc
 Celonis,63,23,https://rework.careers/companies/celonis
 Oura,87,23,https://rework.careers/companies/oura
+Fastly,40,21,https://rework.careers/companies/fastly
+Twin Health,25,21,https://rework.careers/companies/twin-health
 Cresta,26,20,https://rework.careers/companies/cresta
 Housecall Pro,28,20,https://rework.careers/companies/housecall-pro
 Juniper Square,36,20,https://rework.careers/companies/juniper-square
+AlphaSense,67,19,https://rework.careers/companies/alphasense
 SolarWinds,40,19,https://rework.careers/companies/solarwinds
 Intercom,68,18,https://rework.careers/companies/intercom
 Kong,70,18,https://rework.careers/companies/kong
@@ -156,6 +166,7 @@ Instawork,10,12,https://rework.careers/companies/instawork
 Maven Clinic,26,12,https://rework.careers/companies/maven-clinic
 PagerDuty,31,12,https://rework.careers/companies/pagerduty
 Paxos,21,12,https://rework.careers/companies/paxos
+Webai,17,12,https://rework.careers/companies/webai
 Nium,5,11,https://rework.careers/companies/nium
 ShipMonk,53,11,https://rework.careers/companies/shipmonk
 Skillsoft,5,11,https://rework.careers/companies/skillsoft
