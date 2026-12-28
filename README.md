@@ -1,6 +1,6 @@
 # Companies hiring now that have sponsored H-1B visas
 
-**172 companies with 18,701 open US jobs.** Updated 2026-12-27, and every morning after that.
+**172 companies with 18,673 open US jobs.** Updated 2026-12-28, and every day after that.
 
 Most sponsor lists tell you who filed petitions years ago. This one only keeps a company if it has open US jobs today on its own job board, and at least 10 approved H-1B workers on record with USCIS.
 
@@ -12,31 +12,31 @@ Most sponsor lists tell you who filed petitions years ago. This one only keeps a
 
 | Company | Open US jobs | H-1B approvals |
 | --- | ---: | ---: |
-| [LinkedIn](https://rework.careers/companies/linkedin?ref=github) | 117 | 2,563 |
+| [LinkedIn](https://rework.careers/companies/linkedin?ref=github) | 116 | 2,563 |
 | [DoorDash](https://rework.careers/companies/doordash?ref=github) | 395 | 1,302 |
-| [Databricks](https://rework.careers/companies/databricks?ref=github) | 373 | 1,087 |
+| [Databricks](https://rework.careers/companies/databricks?ref=github) | 372 | 1,087 |
 | [Snowflake](https://rework.careers/companies/snowflake?ref=github) | 264 | 1,085 |
 | [Stripe](https://rework.careers/companies/stripe?ref=github) | 324 | 816 |
 | [Pinterest](https://rework.careers/companies/pinterest?ref=github) | 96 | 771 |
 | [Zoox](https://rework.careers/companies/zoox?ref=github) | 282 | 766 |
-| [AbbVie](https://rework.careers/companies/abbvie?ref=github) | 1,255 | 626 |
-| [OpenAI](https://rework.careers/companies/openai?ref=github) | 642 | 622 |
+| [AbbVie](https://rework.careers/companies/abbvie?ref=github) | 1,252 | 626 |
+| [OpenAI](https://rework.careers/companies/openai?ref=github) | 641 | 622 |
 | [Block](https://rework.careers/companies/block?ref=github) | 119 | 551 |
 | [Roblox](https://rework.careers/companies/roblox?ref=github) | 230 | 521 |
 | [Airbnb](https://rework.careers/companies/airbnb?ref=github) | 88 | 492 |
 | [Robinhood](https://rework.careers/companies/robinhood?ref=github) | 190 | 468 |
-| [Zscaler](https://rework.careers/companies/zscaler?ref=github) | 130 | 462 |
+| [Zscaler](https://rework.careers/companies/zscaler?ref=github) | 127 | 462 |
 | [SoFi](https://rework.careers/companies/sofi?ref=github) | 70 | 447 |
 | [Twilio](https://rework.careers/companies/twilio?ref=github) | 51 | 369 |
 | [Instacart](https://rework.careers/companies/instacart?ref=github) | 40 | 368 |
 | [Coinbase](https://rework.careers/companies/coinbase?ref=github) | 163 | 336 |
 | [Western Digital](https://rework.careers/companies/western-digital?ref=github) | 92 | 329 |
 | [Axon](https://rework.careers/companies/axon?ref=github) | 357 | 327 |
-| [Okta](https://rework.careers/companies/okta?ref=github) | 123 | 317 |
+| [Okta](https://rework.careers/companies/okta?ref=github) | 122 | 317 |
 | [Chime Financial](https://rework.careers/companies/chime-financial?ref=github) | 75 | 314 |
-| [Bosch Group](https://rework.careers/companies/bosch-group?ref=github) | 272 | 306 |
-| [Anthropic](https://rework.careers/companies/anthropic?ref=github) | 596 | 300 |
-| [Lyft](https://rework.careers/companies/lyft?ref=github) | 82 | 292 |
+| [Bosch Group](https://rework.careers/companies/bosch-group?ref=github) | 271 | 306 |
+| [Anthropic](https://rework.careers/companies/anthropic?ref=github) | 595 | 300 |
+| [Lyft](https://rework.careers/companies/lyft?ref=github) | 81 | 292 |
 | [Rubrik](https://rework.careers/companies/rubrik?ref=github) | 86 | 287 |
 | [Palantir](https://rework.careers/companies/palantir?ref=github) | 246 | 281 |
 | [GoDaddy](https://rework.careers/companies/godaddy?ref=github) | 10 | 262 |
@@ -54,7 +54,7 @@ Most sponsor lists tell you who filed petitions years ago. This one only keeps a
 | [Gusto](https://rework.careers/companies/gusto?ref=github) | 87 | 161 |
 | [Asana](https://rework.careers/companies/asana?ref=github) | 40 | 158 |
 | [NBCUniversal](https://rework.careers/companies/nbcuniversal?ref=github) | 331 | 153 |
-| [Scale AI](https://rework.careers/companies/scale-ai?ref=github) | 116 | 152 |
+| [Scale AI](https://rework.careers/companies/scale-ai?ref=github) | 117 | 152 |
 | [Duolingo](https://rework.careers/companies/duolingo?ref=github) | 49 | 143 |
 | [Nuro](https://rework.careers/companies/nuro?ref=github) | 99 | 139 |
 | [Motional](https://rework.careers/companies/motional?ref=github) | 64 | 138 |
@@ -64,7 +64,7 @@ Most sponsor lists tell you who filed petitions years ago. This one only keeps a
 | [Klaviyo](https://rework.careers/companies/klaviyo?ref=github) | 95 | 107 |
 | [Ramp](https://rework.careers/companies/ramp?ref=github) | 156 | 107 |
 | [Ripple](https://rework.careers/companies/ripple?ref=github) | 59 | 105 |
-| [Uber Freight](https://rework.careers/companies/uber-freight?ref=github) | 58 | 103 |
+| [Uber Freight](https://rework.careers/companies/uber-freight?ref=github) | 56 | 103 |
 | [Smartsheet](https://rework.careers/companies/smartsheet?ref=github) | 36 | 102 |
 | [Zuora](https://rework.careers/companies/zuora?ref=github) | 22 | 102 |
 | [Carvana](https://rework.careers/companies/carvana?ref=github) | 1,474 | 99 |
@@ -73,7 +73,7 @@ Most sponsor lists tell you who filed petitions years ago. This one only keeps a
 | [Nextdoor](https://rework.careers/companies/nextdoor?ref=github) | 34 | 92 |
 | [Commure](https://rework.careers/companies/commure?ref=github) | 49 | 82 |
 | [Navan](https://rework.careers/companies/navan?ref=github) | 139 | 82 |
-| [Toast](https://rework.careers/companies/toast?ref=github) | 231 | 82 |
+| [Toast](https://rework.careers/companies/toast?ref=github) | 229 | 82 |
 | [Weee!](https://rework.careers/companies/weee?ref=github) | 15 | 82 |
 | [Flexport](https://rework.careers/companies/flexport?ref=github) | 111 | 76 |
 | [Kaseya](https://rework.careers/companies/kaseya?ref=github) | 22 | 75 |
@@ -97,7 +97,7 @@ Most sponsor lists tell you who filed petitions years ago. This one only keeps a
 | [Freshworks](https://rework.careers/companies/freshworks?ref=github) | 60 | 51 |
 | [Squarespace](https://rework.careers/companies/squarespace?ref=github) | 19 | 51 |
 | [Life360](https://rework.careers/companies/life360?ref=github) | 36 | 50 |
-| [Aledade](https://rework.careers/companies/aledade?ref=github) | 87 | 47 |
+| [Aledade](https://rework.careers/companies/aledade?ref=github) | 85 | 47 |
 | [Avery Dennison](https://rework.careers/companies/avery-dennison?ref=github) | 115 | 46 |
 | [Constant Contact](https://rework.careers/companies/constant-contact?ref=github) | 9 | 46 |
 | [Formlabs](https://rework.careers/companies/formlabs?ref=github) | 225 | 45 |
@@ -122,7 +122,7 @@ Most sponsor lists tell you who filed petitions years ago. This one only keeps a
 | [HelloFresh](https://rework.careers/companies/hellofresh?ref=github) | 106 | 32 |
 | [Justworks](https://rework.careers/companies/justworks?ref=github) | 84 | 32 |
 | [PointClickCare](https://rework.careers/companies/pointclickcare?ref=github) | 27 | 32 |
-| [SGS](https://rework.careers/companies/sgs?ref=github) | 229 | 32 |
+| [SGS](https://rework.careers/companies/sgs?ref=github) | 221 | 32 |
 | [Socure](https://rework.careers/companies/socure?ref=github) | 63 | 32 |
 | [Wealthfront](https://rework.careers/companies/wealthfront?ref=github) | 12 | 32 |
 | [OpenTable](https://rework.careers/companies/opentable?ref=github) | 20 | 31 |
@@ -130,7 +130,7 @@ Most sponsor lists tell you who filed petitions years ago. This one only keeps a
 | [Coursera](https://rework.careers/companies/coursera?ref=github) | 4 | 30 |
 | [Yext](https://rework.careers/companies/yext?ref=github) | 12 | 29 |
 | [BitGo](https://rework.careers/companies/bitgo?ref=github) | 31 | 28 |
-| [Airwallex](https://rework.careers/companies/airwallex?ref=github) | 177 | 27 |
+| [Airwallex](https://rework.careers/companies/airwallex?ref=github) | 175 | 27 |
 | [Collibra](https://rework.careers/companies/collibra?ref=github) | 12 | 27 |
 | [Experian](https://rework.careers/companies/experian?ref=github) | 48 | 26 |
 | [Mixpanel](https://rework.careers/companies/mixpanel?ref=github) | 28 | 26 |
@@ -150,7 +150,7 @@ Most sponsor lists tell you who filed petitions years ago. This one only keeps a
 | [Juniper Square](https://rework.careers/companies/juniper-square?ref=github) | 36 | 20 |
 | [AlphaSense](https://rework.careers/companies/alphasense?ref=github) | 67 | 19 |
 | [SolarWinds](https://rework.careers/companies/solarwinds?ref=github) | 40 | 19 |
-| [Intercom](https://rework.careers/companies/intercom?ref=github) | 68 | 18 |
+| [Intercom](https://rework.careers/companies/intercom?ref=github) | 69 | 18 |
 | [Kong](https://rework.careers/companies/kong?ref=github) | 70 | 18 |
 | [Ping Identity](https://rework.careers/companies/ping-identity?ref=github) | 36 | 18 |
 | [Tala](https://rework.careers/companies/tala?ref=github) | 4 | 18 |
@@ -162,7 +162,7 @@ Most sponsor lists tell you who filed petitions years ago. This one only keeps a
 | [KnowBe4](https://rework.careers/companies/knowbe4?ref=github) | 12 | 16 |
 | [StockX](https://rework.careers/companies/stockx?ref=github) | 10 | 16 |
 | [Cision](https://rework.careers/companies/cision?ref=github) | 16 | 15 |
-| [Equinox](https://rework.careers/companies/equinox?ref=github) | 741 | 15 |
+| [Equinox](https://rework.careers/companies/equinox?ref=github) | 740 | 15 |
 | [Hopper](https://rework.careers/companies/hopper?ref=github) | 14 | 15 |
 | [InMobi](https://rework.careers/companies/inmobi?ref=github) | 9 | 15 |
 | [Vercel](https://rework.careers/companies/vercel?ref=github) | 65 | 15 |
