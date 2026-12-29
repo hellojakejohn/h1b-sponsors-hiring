@@ -18,6 +18,10 @@ Most sponsor lists tell you who filed petitions years ago. This one only keeps a
 
 Open an issue. Companies go missing when their job board isn't one we read, or when they file under a legal name we haven't matched.
 
+## Get new jobs by email
+
+Pick a kind of job and get an email when new openings show up, only when there are some, with one-tap unsubscribe. No account needed: [rework.careers/h1b-sponsors-hiring](https://rework.careers/h1b-sponsors-hiring?ref=github).
+
 ## Where this comes from
 
 I build [ReWork](https://rework.careers/?ref=github), which matches your resume to open jobs and tailors it to each one without making anything up. The list is a by-product of the job data, and it's free to use and share with a link back. This is not immigration advice.
